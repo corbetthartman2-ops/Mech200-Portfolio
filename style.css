@@ -5,7 +5,7 @@ body{background:var(--bg);color:var(--text);font-family:"SF Mono",Menlo,Consolas
 background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;background-attachment:fixed}
 body::before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at top,rgba(10,21,16,.5),var(--bg) 85%);z-index:-1}
 nav{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;background:rgba(10,21,16,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:10;flex-wrap:wrap;gap:10px}
-nav .logo{color:var(--accent);font-weight:700;letter-spacing:.1em;text-decoration:none}
+nav .logo{color:var(--accent);font-weight:700;letter-spacing:.03em;text-decoration:none;text-transform:none;font-size:1.6rem}
 nav ul{display:flex;gap:26px;list-style:none;flex-wrap:wrap}
 nav a{color:var(--muted);text-decoration:none;font-size:.82rem;text-transform:uppercase;letter-spacing:.12em}
 nav a:hover,nav a.on{color:var(--accent)}
