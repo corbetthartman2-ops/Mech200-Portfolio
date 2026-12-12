@@ -75,3 +75,5 @@ footer{padding:80px 6vw;text-align:center;color:var(--muted);border-top:1px soli
 
 .gdtimg{display:block;max-width:900px}
 .gdtimg img{width:100%;display:block;border:1px solid var(--line)}
+
+.block .carousel{margin:24px 0 0}
