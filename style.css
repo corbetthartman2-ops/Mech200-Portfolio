@@ -81,3 +81,4 @@ footer{padding:80px 6vw;text-align:center;color:var(--muted);border-top:1px soli
 #cars h3{margin:40px 0 16px;text-align:center}
 .about p{margin:0 0 22px;line-height:1.75}
 .banner.wide img{aspect-ratio:21/9;object-position:50% 100%}
+footer a{color:var(--accent);text-decoration:none}footer a:hover{text-decoration:underline}
