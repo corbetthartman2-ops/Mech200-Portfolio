@@ -64,7 +64,7 @@ footer{padding:80px 6vw;text-align:center;color:var(--muted);border-top:1px soli
 .carousel .track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border:1px solid var(--line);background:var(--panel)}
 .carousel .track::-webkit-scrollbar{display:none}
 .carousel figure{flex:0 0 100%;min-width:0;scroll-snap-align:center;margin:0}
-.carousel figure img{width:100%;height:min(70vh,560px);object-fit:contain;background:#08110d;display:block}
+.carousel figure img,.carousel figure video{width:100%;height:min(70vh,560px);object-fit:contain;background:#08110d;display:block}
 .carousel figcaption{padding:14px 18px;color:var(--muted);font-size:.85rem;text-align:center;border-top:1px solid var(--line)}
 .carousel .nav{position:absolute;top:calc(min(70vh,560px)/2 - 24px);width:48px;height:48px;border:1px solid var(--accent);background:rgba(10,21,16,.8);color:var(--accent);font-size:1.3rem;cursor:pointer;font-family:inherit}
 .carousel .nav:hover{background:var(--accent);color:var(--bg)}
@@ -77,3 +77,5 @@ footer{padding:80px 6vw;text-align:center;color:var(--muted);border-top:1px soli
 .gdtimg img{width:100%;display:block;border:1px solid var(--line)}
 
 .block .carousel{margin:24px 0 0}
+
+#cars h3{margin:40px 0 16px;text-align:center}
