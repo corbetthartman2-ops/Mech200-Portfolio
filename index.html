@@ -52,11 +52,16 @@
 <section id="fabrication">
 <h2>Fabrication &amp; Welding</h2>
 <p class="lead">Personal projects outside of class.</p>
-<div class="fab">
-<figure><img src="images/fab-chassis.jpg" alt="Tube chassis build in progress" loading="lazy"><figcaption>Tube chassis build in progress, April 2026</figcaption></figure>
-<figure><img src="images/fab-motorcycle.jpg" alt="Motorcycle frame project" loading="lazy"><figcaption>Motorcycle frame project, October 2023</figcaption></figure>
-<figure><img src="images/fab-tig-welding.jpg" alt="TIG welding" loading="lazy" style="object-position:50% 40%"><figcaption>TIG welding, October 2023</figcaption></figure>
-<figure><img src="images/fab-corner-weld.jpg" alt="TIG weld on a tube corner joint" loading="lazy"><figcaption>TIG weld on a tube corner joint, February 2025</figcaption></figure>
+<div class="carousel" id="fabCarousel" tabindex="0" aria-label="Fabrication and welding photos">
+<div class="track">
+<figure><img src="images/fab-chassis.jpg" alt="Tube chassis build in progress"><figcaption>Tube chassis build in progress, April 2026</figcaption></figure>
+<figure><img src="images/fab-motorcycle.jpg" alt="Motorcycle frame project"><figcaption>Motorcycle frame project, October 2023</figcaption></figure>
+<figure><img src="images/fab-tig-welding.jpg" alt="TIG welding"><figcaption>TIG welding, October 2023</figcaption></figure>
+<figure><img src="images/fab-corner-weld.jpg" alt="TIG weld on a tube corner joint"><figcaption>TIG weld on a tube corner joint, February 2025</figcaption></figure>
+</div>
+<button class="nav prev" aria-label="Previous photo">&#8592;</button>
+<button class="nav next" aria-label="Next photo">&#8594;</button>
+<div class="dots"></div>
 </div>
 </section>
 
@@ -75,5 +80,19 @@
 <p class="lead">[your CSU email] &middot; [LinkedIn] &middot; [GitHub]</p>
 </section>
 <footer>&copy; 2026 Corbett &middot; Colorado State University</footer>
+<script>
+(function(){
+var c=document.getElementById('fabCarousel');if(!c)return;
+var t=c.querySelector('.track'),n=t.children.length,d=c.querySelector('.dots'),dots=[];
+for(var i=0;i<n;i++){(function(i){var b=document.createElement('button');b.setAttribute('aria-label','Photo '+(i+1));b.onclick=function(){go(i)};d.appendChild(b);dots.push(b)})(i)}
+function cur(){return Math.round(t.scrollLeft/t.clientWidth)}
+function go(i){i=Math.max(0,Math.min(n-1,i));t.scrollTo({left:i*t.clientWidth,behavior:'smooth'})}
+function upd(){var k=cur();dots.forEach(function(x,i){x.className=i===k?'on':''})}
+t.addEventListener('scroll',upd);upd();
+c.querySelector('.prev').onclick=function(){go(cur()-1)};
+c.querySelector('.next').onclick=function(){go(cur()+1)};
+c.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){go(cur()-1);e.preventDefault()}if(e.key==='ArrowRight'){go(cur()+1);e.preventDefault()}});
+})();
+</script>
 </body>
 </html>
